@@ -34,8 +34,8 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Model files (large)
-*.keras
+# Model files (large) - tracked by Git LFS
+# *.keras - tracked by Git LFS, do not ignore
 *.h5
 *.pkl
 *.pth
